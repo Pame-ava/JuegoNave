@@ -1,0 +1,15 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\BonusPotenciador.h
+F:\JuegoNave\Source\JuegoNave\Bonus.h
+F:\JuegoNave\Source\JuegoNave\BonusI.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\BonusI.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\Bonus.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\BonusPotenciador.generated.h
+F:\JuegoNave\Source\JuegoNave\JuegoNavePawn.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\JuegoNavePawn.generated.h

@@ -1,0 +1,5 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\EnemigoRapido.h
+F:\JuegoNave\Source\JuegoNave\Enemigo.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\Enemigo.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoRapido.generated.h

@@ -1,0 +1,25 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\FabricaEnemigos.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/NoExportTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Math/UnitConversion.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Math/UnitConversion.inl
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Core\Public\Internationalization/PolyglotTextData.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\AssetRegistry/ARFilter.h
+F:\JuegoNave\Source\JuegoNave\Enemigo.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\Enemigo.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoAtacante.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoAtacante.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoEscudo.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoEscudo.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoBloqueador.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoBloqueador.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoExplosivo.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoExplosivo.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoLaser.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoLaser.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoJefeFinal.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoJefeFinal.generated.h
+F:\JuegoNave\Source\JuegoNave\EnemigoRapido.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\EnemigoRapido.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\FabricaEnemigos.generated.h

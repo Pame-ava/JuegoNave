@@ -1,0 +1,5 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\MeteoritoFantasma.h
+F:\JuegoNave\Source\JuegoNave\Meteorito.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\Meteorito.generated.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\MeteoritoFantasma.generated.h

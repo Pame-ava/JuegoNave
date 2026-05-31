@@ -1,0 +1,3 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\BonusI.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\BonusI.generated.h

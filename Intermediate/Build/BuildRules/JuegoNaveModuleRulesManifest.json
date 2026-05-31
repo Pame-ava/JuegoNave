@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"F:\\JuegoNave\\Source\\JuegoNave\\JuegoNave.Build.cs",
+		"F:\\JuegoNave\\Source\\JuegoNave.Target.cs",
+		"F:\\JuegoNave\\Source\\JuegoNaveEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}

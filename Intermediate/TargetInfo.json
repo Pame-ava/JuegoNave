@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "JuegoNave",
+			"Path": "F:\\JuegoNave\\Source\\JuegoNave.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "JuegoNaveEditor",
+			"Path": "F:\\JuegoNave\\Source\\JuegoNaveEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

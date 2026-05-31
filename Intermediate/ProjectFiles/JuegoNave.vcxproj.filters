@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\JuegoNave.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{1BBA822A-0E73-4552-868E-24CE2CAE2A0A}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\JuegoNave.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\JuegoNaveEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{CA84C4DB-E9A7-4326-A3E6-B92110C870C5}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\JuegoNave">
+      <UniqueIdentifier>{F46AF94B-477B-4211-ACCB-12CDD1CCD049}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\JuegoNave\Arma.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\Arma.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\ArmaBase.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\ArmaBase.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\ArmaFuerte.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\ArmaFuerte.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\ArmaNormal.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\ArmaNormal.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\Bonus.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\Bonus.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\BonusComodin.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\BonusComodin.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\BonusI.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\BonusI.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\BonusPotenciador.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\BonusPotenciador.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\BonusReparacion.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\BonusReparacion.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\DecoradorArma.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\DecoradorArma.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\Enemigo.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\Enemigo.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoAtacante.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoAtacante.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoBloqueador.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoBloqueador.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoEscudo.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoEscudo.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoExplosivo.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoExplosivo.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoJefeFinal.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoJefeFinal.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoLaser.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoLaser.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\EnemigoRapido.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\EnemigoRapido.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\FabricaEnemigos.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\FabricaEnemigos.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\FabricaMeteoritos.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\FabricaMeteoritos.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\GenerarLaberinto.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\GenerarLaberinto.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\JuegoNave\JuegoNave.Build.cs">
+      <Filter>Source\JuegoNave</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\JuegoNave\JuegoNave.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\JuegoNave.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\JuegoNaveGameMode.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\JuegoNaveGameMode.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\JuegoNavePawn.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\JuegoNavePawn.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\JuegoNaveProjectile.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\JuegoNaveProjectile.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\Meteorito.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\Meteorito.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\MeteoritoDestructible.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\MeteoritoDestructible.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\MeteoritoFantasma.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\MeteoritoFantasma.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\MeteoritoMovil.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\MeteoritoMovil.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\JuegoNave\NivelBuilder.cpp">
+      <Filter>Source\JuegoNave</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\JuegoNave\NivelBuilder.h">
+      <Filter>Source\JuegoNave</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

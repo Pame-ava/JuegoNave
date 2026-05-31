@@ -1,0 +1,5 @@
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Development\JuegoNave\Definitions.JuegoNave.h
+F:\JuegoNave\Source\JuegoNave\ArmaFuerte.h
+F:\JuegoNave\Source\JuegoNave\DecoradorArma.h
+F:\JuegoNave\Source\JuegoNave\Arma.h
+F:\JuegoNave\Intermediate\Build\Win64\UE4Editor\Inc\JuegoNave\Arma.generated.h
